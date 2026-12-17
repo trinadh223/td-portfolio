@@ -109,7 +109,7 @@ const about: About = {
   },
   calendar: {
     display: true,
-    link: "https://calendly.com/trinadhdivvela/30min-discussion",
+    link: "https://calendly.com/trinadh08/30min",
   },
   intro: {
     display: true,
