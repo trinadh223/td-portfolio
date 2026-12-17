@@ -45,6 +45,9 @@ const TimeDisplay: React.FC<TimeDisplayProps> = ({ timeZone, locale = "en-GB" })
 
 export default TimeDisplay;
 
+// Static file in public/. ToggleButton passes target and prefetch to the link.
+const cvLink = { href: "/Trinadh-Divvela-CV.pdf", target: "_blank", prefetch: false };
+
 export const Header = () => {
   return (
     <>
@@ -89,7 +92,7 @@ export const Header = () => {
             </Flex>
             <ToggleButton
               prefixIcon="document"
-              href="https://docs.google.com/document/d/17gxD23a6GjTwMNsQTqHoVxf302OhN3paYiTlUZmHSk4/export?format=pdf"
+              {...cvLink}
               label="CV"
             />
             {display.themeSwitcher && <ThemeToggle />}

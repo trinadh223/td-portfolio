@@ -116,10 +116,10 @@ const about: About = {
     title: "Introduction",
     description: (
       <>
-        Product manager with 6 years across enterprise digital products and AI-native startups. Founder and product lead of Fluxgo, solving intercity mobility in India with reliable carpools and shared cabs.
+        AI Product Manager and founder with six years of experience building 0-to-1 AI-native B2B SaaS and consumer products and leading digital transformation.
         <br />
         <br />
-        Co-founded Vachas AI and Omni AI, spanning strategy to MVP execution. At ICICI Bank, led web transformation, with a 15x discovery improvement and a personalization pilot that lifted conversion 4%. Earlier, software engineer at Persistent Systems and Perpule (acquired by Amazon). IIT Kharagpur.
+        Built voice agents and automated end-to-end post-call workflows at Vachas AI, achieving 94% data extraction accuracy. Built AI reporting for engineering teams at Omni AI. Founded Fluxgo and built content pipelines for its intercity carpooling app. The pilot onboarded 150+ members and recorded 30+ completed rides. Led ICICI Bank’s website migration, cut Nearby Offers load time from 12 seconds to 0.8 seconds, and ran a personalization pilot that lifted conversion by 4%. Graduated from IIT Kharagpur.
       </>
     ),
   },
@@ -129,13 +129,14 @@ const about: About = {
     experiences: [
       {
         company: "Fluxgo",
-        timeframe: "Sep 2026 - Present",
+        timeframe: "Sep 2026 - Dec 2026",
         location: "Bengaluru, India",
-        role: "Founder & Product Lead",
+        role: "Founder & Product",
         achievements: [
-          <>Founded Fluxgo (fluxgo.in) to make intercity carpools and shared cabs reliable in India, live on iOS, Android, web and a cab partner app with 140+ members and 50+ rides shared.</>,
-          <>Shipped trust and safety flows: work email badges, vehicle checks, visible no-show records, women co-traveller option, and KYC cab onboarding.</>,
-          <>Designed an invisible AI engine starting with ride reliability: AI suggests while the product decides, rolling out in stages only after accuracy is proven.</>,
+          <>Built Fluxgo from initial problem discovery to a live intercity carpooling pilot in India.</>,
+          <>Spoke with users and identified gaps in trust and reliability. Riders were unsure who they would travel with and whether posted rides would go ahead.</>,
+          <>Onboarded 150+ members and reached 30+ completed rides. Live on iOS, Android and the web.</>,
+          <>Built and ran an AI-assisted content pipeline for scripting, picture generation, review checks, scheduling and cross-posting. Fluxgo content reached 15K+ impressions across multiple channels.</>,
         ],
         images: [],
       },
@@ -145,27 +146,10 @@ const about: About = {
         location: "Bengaluru, India",
         role: "Founder & Product Lead",
         achievements: [
-          <>
-            Built an AI-native execution intelligence platform giving engineering teams
-            real-time visibility into work progress without manual updates — owning product
-            strategy, technical architecture, and GTM planning.
-          </>,
-          <>
-            Identified the core problem through 15+ user interviews with PMs and Tech Leads:
-            engineering teams spend 3-5 hrs/week compiling status updates manually. Designed a
-            signals-based approach — watch what happens (GitHub, CI/CD) instead of asking
-            engineers to update tools.
-          </>,
-          <>
-            Designed system architecture integrating GitHub webhooks, an AI summarization
-            layer, and Slack delivery. Built n8n automation workflows for real-time alerts,
-            daily digest generation, and risk detection (stale PRs, stuck tickets).
-          </>,
-          <>
-            Completed the core task management system, GitHub integration, and AI
-            summarization module. Defined MVP success criteria: 10 active teams and 70%+
-            digest view rate within 4 weeks of launch.
-          </>,
+          <>Built an AI-native execution intelligence platform for engineering teams to reduce manual status reporting.</>,
+          <>Interviewed 15+ PMs and Tech Leads and found teams spend 3-5 hrs/week compiling status updates. Defined a signals-based product using engineering activity to generate actionable updates.</>,
+          <>Built core features for task management, project planning, cycles, productivity tracking, and personal work. Developed AI digests and standups covering progress, priorities, blockers, and risks. Integrated with GitHub and Slack, and planned for Jira and Linear.</>,
+          <>Defined MVP success criteria of 10 active teams and a 70%+ digest view rate within four weeks.</>,
         ],
         images: [],
       },
@@ -175,30 +159,10 @@ const about: About = {
         location: "Bengaluru, India",
         role: "Co-Founder & Product Strategy",
         achievements: [
-          <>
-            Built an enterprise voice AI platform automating outbound calls (NPS surveys,
-            feedback collection, follow-ups), replacing expensive and inconsistent manual BPO
-            operations.
-          </>,
-          <>
-            Architected an end-to-end voice AI pipeline — STT (Deepgram), LLM response
-            generation (GPT-4o/3.5), TTS (Cartesia) — achieving sub-1.5s response latency for
-            natural conversations.
-          </>,
-          <>
-            Achieved 94% data extraction accuracy for structured outputs (NPS scores,
-            sentiment, issue categorization) and implemented dynamic LLM routing, reducing API
-            costs by 40% by matching model complexity to call requirements.
-          </>,
-          <>
-            Integrated Exotel (telephony), Pinecone (vector DB for knowledge base), and
-            multiple LLM providers. Built n8n workflows for automated post-call processing —
-            transcription, extraction, and report delivery via Slack.
-          </>,
-          <>
-            Implemented a Voice Activity Detection (VAD) system to handle interruptions and
-            background noise, reducing the false interruption rate from 23% to 8%.
-          </>,
+          <>Built a production voice AI platform for outbound NPS surveys, feedback collection and follow-ups.</>,
+          <>Designed the STT-LLM-TTS pipeline using Deepgram, GPT-4o/3.5 and Cartesia, achieving sub-1.5 sec response latency for natural conversations.</>,
+          <>Achieved 94% structured-data extraction accuracy, reduced API costs by 40% through dynamic LLM routing, and cut false interruption rate from 23% to 8% using Voice Activity Detection.</>,
+          <>Integrated Exotel, Pinecone and multiple LLM providers; automated post-call transcription, extraction and report delivery with n8n.</>,
         ],
         images: [],
       },
@@ -208,34 +172,12 @@ const about: About = {
         location: "Hyderabad, India",
         role: "Senior Technical Manager",
         achievements: [
-          <>
-            Led website migration and digital transformation across multiple digital channels,
-            coordinating cross-functional teams and presenting progress to the CTO weekly.
-            Promoted to Senior Technical Manager within 2 years.
-          </>,
-          <>
-            Owned end-to-end delivery of the NLI website migration project — requirements
-            gathering, sprint planning, vendor coordination, UAT, and production deployment —
-            ensuring on-time delivery.
-          </>,
-          <>
-            Reduced "Nearby Offers" page load time from 12 seconds to 0.8 seconds (15x
-            improvement) by redesigning the architecture with client-side pagination and
-            viewport-based lazy loading.
-          </>,
-          <>
-            Owned the roadmap and implementation of Adobe Experience Cloud (Analytics, Target)
-            and ran a personalization pilot for the credit card section achieving a 4%
-            conversion improvement.
-          </>,
-          <>
-            Built a Jira workflow from scratch and established team rituals (Monday planning,
-            daily standups, Friday demos) that became templates for other projects.
-          </>,
-          <>
-            Coordinated security audits, penetration testing, and user access governance
-            including SAML integration for enterprise SSO.
-          </>,
+          <>Led website migration and digital transformation across multiple banking channels, coordinating product, engineering, business, security, compliance and vendors. Presented progress to CTO weekly; promoted to Senior Technical Manager within 2 years.</>,
+          <>Owned the NLI website migration end to end, from requirements and sprint planning through vendor coordination, UAT and production deployment.</>,
+          <>Reduced Nearby Offers load time from 12 seconds to 0.8 seconds (15x) through client-side pagination, viewport-based lazy loading and asset optimization.</>,
+          <>Owned roadmap and implementation of Adobe Experience Cloud, including Analytics and Target; a credit-card personalization pilot improved conversion by 4%.</>,
+          <>Resolved an Adobe Target security conflict with an anonymized identifier approach; coordinated security audits, access governance and SAML-based enterprise SSO.</>,
+          <>Built Jira workflows, dashboards and planning/demo rituals that became templates for other projects.</>,
         ],
         images: [],
       },
@@ -245,20 +187,10 @@ const about: About = {
         location: "Pune, India (Remote)",
         role: "Software Development Engineer",
         achievements: [
-          <>
-            Engineered enterprise-scale Salesforce integrations for banking clients, enhancing
-            credit assessment accuracy by integrating with external banking systems (POSIDEX,
-            NSDL, MDM, FICO, CBS) for loan processing.
-          </>,
-          <>
-            Implemented Aadhaar Vault integration to mask sensitive customer identification
-            numbers and developed a consent management portal using Salesforce custom domains
-            to streamline compliance audits.
-          </>,
-          <>
-            Architected and deployed a Global Search feature for the entire loan application
-            system, significantly reducing case retrieval time for operational teams.
-          </>,
+          <>Built Salesforce integrations and workflow features for banking loan-processing systems.</>,
+          <>Connected Salesforce with POSIDEX, NSDL, MDM, FICO and CBS to create a unified credit-assessment data flow.</>,
+          <>Implemented Aadhaar Vault masking and a consent-management portal to support privacy and audit requirements.</>,
+          <>Built Global Search across the loan application system to reduce case retrieval effort for operations teams.</>,
         ],
         images: [],
       },
@@ -268,19 +200,9 @@ const about: About = {
         location: "Bengaluru, India",
         role: "Software Development Intern",
         achievements: [
-          <>
-            Built high-performance payment infrastructure for a retail-tech startup later
-            acquired by Amazon, using REST APIs, Spring Boot, Cloud SQL, and Google App Engine.
-          </>,
-          <>
-            Led code refactoring and component optimization resulting in an 83% reduction in
-            payment transaction latency through microservice optimization.
-          </>,
-          <>
-            Designed and implemented DAO and BO layers for multiple payment providers including
-            Amazon Pay, Paytm UPI/Auto Debit, and PhonePe, ensuring reliable transaction
-            routing.
-          </>,
+          <>Reduced payment transaction latency by 83% through microservice refactoring and optimization.</>,
+          <>Built payment microservices using REST APIs, Spring Boot, Cloud SQL and Google App Engine for high-concurrency transaction flows.</>,
+          <>Integrated Amazon Pay, Paytm UPI/Auto Debit and PhonePe for reliable transaction routing.</>,
         ],
         images: [],
       },
@@ -323,6 +245,9 @@ const about: About = {
           { name: "Cursor" },
           { name: "AI Summarization" },
           { name: "Prompt Engineering" },
+          { name: "MCP" },
+          { name: "Evals" },
+          { name: "Observability" },
         ],
         images: [],
       },
@@ -341,6 +266,10 @@ const about: About = {
           { name: "Stakeholder Management" },
           { name: "Agile Project Management" },
           { name: "Data-driven Decision Making" },
+          { name: "Product Strategy" },
+          { name: "UX Design" },
+          { name: "Experimentation & A/B Testing" },
+          { name: "Product Analytics" },
         ],
         images: [],
       },
@@ -356,6 +285,9 @@ const about: About = {
           { name: "Adobe Experience Manager" },
           { name: "Salesforce" },
           { name: "API Integration" },
+          { name: "Webhooks" },
+          { name: "System Architecture" },
+          { name: "Data Visualization" },
         ],
         images: [],
       },
@@ -371,6 +303,8 @@ const about: About = {
           { name: "JIRA" },
           { name: "Google Analytics" },
           { name: "Notion" },
+          { name: "GitHub" },
+          { name: "VS Code" },
         ],
         images: [],
       },

@@ -40,8 +40,8 @@ export const featured = {
   items: [
     {
       name: "Fluxgo",
-      period: "Sep 2026 - Present",
-      role: "Founder & Product Lead",
+      period: "Sep 2026 - Dec 2026",
+      role: "Founder & Product",
       summary:
         "Reliable intercity carpools and shared cabs in India, built around visible no-show records, fixed seat prices and verified members.",
       href: "/work/fluxgo",

@@ -37,6 +37,7 @@ npx serve out            # serve the static export
 | What | Where |
 | --- | --- |
 | Personal info, résumé, skills, achievements, social links | `src/resources/content.tsx` |
+| CV (header link) | replace `public/Trinadh-Divvela-CV.pdf`; keep the file name |
 | Theme, colors, enabled routes, SEO base URL | `src/resources/once-ui.config.ts` |
 | Project case studies | add a `.mdx` file to `src/app/work/projects/` |
 | Blog posts | published on Medium; the home page fetches them automatically. Local `.mdx` posts under `src/app/blog/posts/` are also supported. |
