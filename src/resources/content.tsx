@@ -315,9 +315,6 @@ const about: About = {
     title: "Achievements",
     items: [
       {
-        title: <>Launched Fluxgo on the App Store and Google Play as a solo builder in 2026.</>,
-      },
-      {
         title: <>Received the Bravo Team Award at Persistent Systems</>,
       },
       {
